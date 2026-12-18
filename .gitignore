@@ -1,0 +1,7 @@
+build/bin
+frontend/dist
+frontend/node_modules
+
+# 本地私有配置（含软件路径 / API Key，切勿提交）
+apps.json
+**/apps.json

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "PhotographyAssistant",
+  "outputfilename": "PhotographyAssistant",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "余渔鱼",
+    "email": ""
+  },
+  "info": {
+    "CompanyName": "余渔鱼",
+    "ProductName": "PhotographyAssistant",
+    "ProductVersion": "1.0.1",
+    "Copyright": "Copyright © 余渔鱼",
+    "Comments": "Photography Assistant · 摄影助手"
+  }
+}
